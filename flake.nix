@@ -14,10 +14,10 @@
           config.allowUnfree = true; 
         };
 
-        version = "26.41.1";
-        debFile = "MAX-26.41.1.83827.deb";
+        version = "26.44.1";
+        debFile = "MAX-26.44.1.85905.deb";
         srcUrl = "https://download.max.ru/linux/deb/pool/main/m/max/${debFile}";
-        srcHash = "sha256-HBCI98dI8M/UCpoPfcT1dYl5Q6hthx3oFphbDXsQ5Co=";
+        srcHash = "sha256-kR/UpSVx3w6w4ZHx7fOkAsEvVPQ0Q0MYK0Pjme27MsI=";
 
         libs = with pkgs; [
           # X11 Core
